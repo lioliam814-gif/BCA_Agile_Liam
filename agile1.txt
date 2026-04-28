@@ -1,0 +1,6 @@
+// Simple Java Program
+class AgileExample {
+    public static void main(String[] args) {
+        System.out.println("Hello, Agile World!");
+    }
+}
